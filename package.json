@@ -1,0 +1,48 @@
+{
+  "name": "facilguide-accessible-theme",
+  "displayName": "FacilGuide Accessible",
+  "description": "A high-contrast, accessibility-first dark theme by FacilGuide. Designed for maximum readability with large contrast ratios and clear color distinctions. Ideal for extended coding sessions.",
+  "version": "1.0.0",
+  "publisher": "arnaudleroy-studio",
+  "author": {
+    "name": "Arnaud Leroy"
+  },
+  "license": "MIT",
+  "homepage": "https://facil.guide",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/arnaudleroy-studio/facilguide-vscode"
+  },
+  "bugs": {
+    "url": "https://github.com/arnaudleroy-studio/facilguide-vscode/issues"
+  },
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "accessible",
+    "high-contrast",
+    "green",
+    "facilguide",
+    "accessibility",
+    "color-theme"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "FacilGuide Accessible",
+        "uiTheme": "vs-dark",
+        "path": "./themes/facilguide-color-theme.json"
+      }
+    ]
+  },
+  "galleryBanner": {
+    "color": "#0d1117",
+    "theme": "dark"
+  }
+}
